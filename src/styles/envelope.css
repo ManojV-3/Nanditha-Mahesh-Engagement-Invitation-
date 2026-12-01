@@ -1,0 +1,95 @@
+.env-wrap {
+  position: relative;
+  width: min(72vw, 440px, 56svh);
+  aspect-ratio: 3 / 2;
+}
+
+.env {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.env-back {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(160deg, #e6cfa4 0%, #d9bd8d 100%);
+  border: 1px solid #c6a15b;
+  box-shadow:
+    0 22px 26px -20px rgba(84, 32, 42, 0.5),
+    0 0 0 1px rgba(255, 245, 232, 0.6) inset;
+}
+
+.env-card {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  top: 7%;
+  height: 86%;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.2rem;
+  padding-top: 5%;
+  text-align: center;
+  color: #54202a;
+  background-color: #fbf1de;
+  background-image:
+    var(--paper),
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.85), transparent 68%);
+  border: 1px solid #c6a15b;
+  box-shadow: 0 12px 28px -10px rgba(84, 32, 42, 0.5);
+  will-change: transform;
+}
+.env-card::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(198, 161, 91, 0.7);
+  pointer-events: none;
+}
+
+.env-front {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.env-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 56%;
+  z-index: 5;
+  transform-origin: 50% 0%;
+  will-change: transform;
+}
+
+.env-seal {
+  position: absolute;
+  left: 50%;
+  top: 56%;
+  width: 21%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  z-index: 7;
+  filter: drop-shadow(0 6px 8px rgba(60, 20, 10, 0.5));
+}
+
+.spark {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #fff3cf 0%, #c6a15b 70%);
+  box-shadow: 0 0 10px 2px rgba(198, 161, 91, 0.8);
+  pointer-events: none;
+  z-index: 30;
+}
